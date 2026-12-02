@@ -411,6 +411,94 @@ export const CLOSET2_SEED: Closet2SeedSpec[] = [
     photoFile: 'closet2/closet2-drain-weasel-refill.jpg',
     listingPhotoFile: 'closet2-listing/closet2-drain-weasel-refill.jpg',
   },
+  {
+    id: 'closet2-lift-rod',
+    name: "Bathroom faucet pop-up lift rod",
+    description: "Chrome bathroom faucet pop-up lift rod with ball/knob top, about 10 in",
+    quantity: 1,
+    cost: 8.98,
+    location: 'Black closet 2nd shelf',
+    application: 'Hardware / plumbing supplies',
+    photoFile: 'closet2/closet2-lift-rod.jpg',
+    listingPhotoFile: 'closet2-listing/closet2-lift-rod.jpg',
+  },
+  {
+    id: 'closet2-widespread-valves',
+    name: "Widespread lavatory faucet valve pair",
+    description: "Widespread lavatory faucet valve pair, brass bodies with chrome lever handles and copper risers; spout not included",
+    quantity: 1,
+    cost: 58.77,
+    location: 'Black closet 2nd shelf',
+    application: 'Hardware / plumbing supplies',
+    photoFile: 'closet2/closet2-widespread-valves.jpg',
+    listingPhotoFile: 'closet2-listing/closet2-widespread-valves.jpg',
+  },
+  {
+    id: 'closet2-valve-brackets',
+    name: "Brass faucet valve mounting brackets",
+    description: "Brass faucet valve mounting brackets/lock rings with screws",
+    quantity: 2,
+    cost: 8.79,
+    location: 'Black closet 2nd shelf',
+    application: 'Hardware / plumbing supplies',
+    photoFile: 'closet2/closet2-valve-brackets.jpg',
+    listingPhotoFile: 'closet2-listing/closet2-valve-brackets.jpg',
+  },
+  {
+    id: 'closet2-spout-shank',
+    name: "Chrome faucet spout mounting shank",
+    description: "Chrome widespread faucet spout mounting shank with black gasket",
+    quantity: 1,
+    cost: 7.99,
+    location: 'Black closet 2nd shelf',
+    application: 'Hardware / plumbing supplies',
+    photoFile: 'closet2/closet2-spout-shank.jpg',
+    listingPhotoFile: 'closet2-listing/closet2-spout-shank.jpg',
+  },
+  {
+    id: 'closet2-shower-elbow',
+    name: "Chrome 1/2 in shower supply elbow",
+    description: "Chrome 1/2 in brass handheld shower supply elbow (drop ell) with male thread",
+    quantity: 1,
+    cost: 51.99,
+    location: 'Black closet 2nd shelf',
+    application: 'Hardware / plumbing supplies',
+    photoFile: 'closet2/closet2-shower-elbow.jpg',
+    listingPhotoFile: 'closet2-listing/closet2-shower-elbow.jpg',
+  },
+  {
+    id: 'closet2-fluidmaster-lever',
+    name: "Fluidmaster Perfect Fit toilet tank lever",
+    description: "Fluidmaster Perfect Fit universal toilet tank levers, one new 642 brushed nickel on card, one loose chrome",
+    quantity: 2,
+    cost: 10.47,
+    location: 'Black closet 2nd shelf',
+    application: 'Hardware / plumbing supplies',
+    photoFile: 'closet2/closet2-fluidmaster-lever.jpg',
+    listingPhotoFile: 'closet2-listing/closet2-fluidmaster-lever.jpg',
+  },
+  {
+    id: 'closet2-shower-hose',
+    name: "Stainless steel handheld shower hose, 60 in",
+    description: "Stainless steel handheld shower hose, 60 in",
+    quantity: 1,
+    cost: 6.37,
+    location: 'Black closet 2nd shelf',
+    application: 'Hardware / plumbing supplies',
+    photoFile: 'closet2/closet2-shower-hose.jpg',
+    listingPhotoFile: 'closet2-listing/closet2-shower-hose.jpg',
+  },
+  {
+    id: 'closet2-popup-drain-body',
+    name: "Plastic bathroom sink pop-up drain body",
+    description: "Plastic black bathroom sink pop-up drain body with pivot rod and clip, bagged new",
+    quantity: 1,
+    cost: 8.04,
+    location: 'Black closet 2nd shelf',
+    application: 'Hardware / plumbing supplies',
+    photoFile: 'closet2/closet2-popup-drain-body.jpg',
+    listingPhotoFile: 'closet2-listing/closet2-popup-drain-body.jpg',
+  },
 ]
 
 
@@ -445,7 +533,7 @@ function toRecord(spec: Closet2SeedSpec, photoCount: number, now: number): ItemR
   }
 }
 
-const CLOSET2_RETAIL_VERSION = '4'
+const CLOSET2_RETAIL_VERSION = '5'
 const CLOSET2_RETAIL_KEY = 'inventory-closet2-retail-version'
 
 /** Insert missing closet2 items; refresh photos + costs away from StoDo when version bumps. */
